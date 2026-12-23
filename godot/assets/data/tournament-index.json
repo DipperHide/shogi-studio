@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-22T02:44:07.949219+00:00",
+  "updated_utc": "2026-12-23T01:28:16.556274+00:00",
   "sources": [
     {
       "url": "http://live.shogi.or.jp/oui/",
@@ -30,6 +30,26 @@
   "games": [
     {
       "tags": {
+        "開始日時": "2026/12/22 10:00",
+        "終了日時": "2026/12/22 15:16",
+        "棋戦": "第52期棋王戦コナミグループ杯挑戦者決定二番勝負第２局",
+        "戦型": "相掛かり",
+        "持ち時間": "4時間",
+        "場所": "東京・将棋会館",
+        "手合割": "平手",
+        "先手": "石井健太郎七段",
+        "後手": "渡辺明九段"
+      },
+      "plies": 86,
+      "terminal": "87 投了",
+      "moves_sha256": "56cfabf4d41154e3a29850a4906e9dd6425506198287999054e35ac3eb448aee",
+      "id": "kiou202612220101",
+      "source": "http://live.shogi.or.jp/kiou/kifu/52/kiou202612220101.html",
+      "kif_source": "http://live.shogi.or.jp/kiou/kifu/52/kiou202612220101.kif",
+      "sha256": "ba6ad64fe954cbd1cb50a4934d09e3cc79c55eb61c6213009b27a4d1ea9f199b"
+    },
+    {
+      "tags": {
         "開始日時": "2026/12/17 10:00",
         "終了日時": "2026/12/17 18:54",
         "棋戦": "第52期棋王戦コナミグループ杯挑戦者決定二番勝負第１局",
@@ -46,7 +66,7 @@
       "id": "kiou202612170101",
       "source": "http://live.shogi.or.jp/kiou/kifu/52/kiou202612170101.html",
       "kif_source": "http://live.shogi.or.jp/kiou/kifu/52/kiou202612170101.kif",
-      "sha256": "cbbdd8c55e6d9a4a0409f1a50566c233e1ac654d38263d5b4452cf4c1fff0499"
+      "sha256": "a776876ae0098bae99f0b49d9444e56063637a31118a08be727a858ffb510a71"
     },
     {
       "tags": {
